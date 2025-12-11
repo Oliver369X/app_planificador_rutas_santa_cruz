@@ -61,7 +61,7 @@ class RestRequestPlanService implements RequestPlanService {
       final appName = await PackageInfoPlatform.appName();
       final uniqueId = TrufiAppId.getUniqueId;
       return await http.get(request, headers: {
-        "User-Agent": "Trufi/$packageInfoVersion/$uniqueId/$appName",
+        "User-Agent": "Trufi/$packageInfoVersion/$uniqueId/${appName.replaceAll(RegExp(r'[^\x20-\x7E]'), '')}",
       });
     } on Exception catch (e) {
       throw FetchOnlineRequestException(e);

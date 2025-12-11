@@ -8,7 +8,7 @@ class AppConfig {
   // Para dispositivo físico usar la IP de tu PC (ej: 192.168.1.x)
   static const String backendBaseUrl = String.fromEnvironment(
     'BACKEND_URL',
-    defaultValue: 'http://10.0.2.2:8000',  // Android emulator
+    defaultValue: 'https://planificador-de-rutas-de-micros-santa.onrender.com',
   );
   
   // Endpoints OTP (Open Trip Planner compatible)
